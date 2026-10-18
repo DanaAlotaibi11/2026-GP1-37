@@ -1,0 +1,7 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+# model files are big; share them outside git
+app/src/main/assets/*.onnx
