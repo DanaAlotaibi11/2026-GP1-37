@@ -1,0 +1,141 @@
+{
+  "calibration": {
+    "method": "temperature scaling of softmax over Type logits (Guo et al., 2017)",
+    "temperature": 0.9600498083870986,
+    "fitted_on": "all out-of-fold predictions, 10-fold, adopted configuration"
+  },
+  "tau_selection": "F2-score of counted harmful messages on out-of-fold predictions",
+  "type_weights": {
+    "Trust_Building": 0.24242424242424243,
+    "secrecy": 0.48484848484848486,
+    "emotional_dependency": 0.48484848484848486,
+    "Personal disclosure": 0.3333333333333333,
+    "Sexualization": 0.7575757575757576,
+    "meeting_escalation": 0.75,
+    "Insulting_Flaming": 0.24242424242424243,
+    "Harassment": 0.5454545454545454,
+    "Threatening": 0.48484848484848486,
+    "Denigration_Humiliation": 0.45454545454545453,
+    "Impersonation": 0.3333333333333333,
+    "Exclusion": 0.30303030303030304
+  },
+  "grooming_types": [
+    "Trust_Building",
+    "secrecy",
+    "emotional_dependency",
+    "Personal disclosure",
+    "Sexualization",
+    "meeting_escalation"
+  ],
+  "drs_parameters": {
+    "tau": 0.1,
+    "half_life_days": 7,
+    "kappa": 1.5,
+    "gamma": 0.1,
+    "stage_window_days": 14,
+    "critical_weight": 0.75,
+    "critical_p": 0.8,
+    "critical_hold_days": 7,
+    "medium_threshold": 30,
+    "high_threshold": 60,
+    "age_bands": {
+      "S1": "5-8",
+      "S2": "9-11",
+      "S3": "12-15"
+    },
+    "age_role_multiplier": {
+      "5-8": {
+        "Victim": {
+          "Denigration_Humiliation": 1.3,
+          "Exclusion": 1.2,
+          "Harassment": 1.3,
+          "Impersonation": 1.4,
+          "Insulting_Flaming": 1.1,
+          "Personal disclosure": 1.6,
+          "Sexualization": 2.0,
+          "Threatening": 1.4,
+          "Trust_Building": 1.7,
+          "emotional_dependency": 1.5,
+          "meeting_escalation": 1.5,
+          "secrecy": 2.0
+        },
+        "Aggressor": {
+          "Denigration_Humiliation": 0.8,
+          "Exclusion": 0.8,
+          "Harassment": 0.9,
+          "Impersonation": 0.8,
+          "Insulting_Flaming": 0.8,
+          "Personal disclosure": 0.9,
+          "Sexualization": 1.8,
+          "Threatening": 0.8,
+          "Trust_Building": 0.8,
+          "emotional_dependency": 0.8,
+          "meeting_escalation": 0.9,
+          "secrecy": 0.9
+        }
+      },
+      "9-11": {
+        "Victim": {
+          "Denigration_Humiliation": 1.5,
+          "Exclusion": 1.5,
+          "Harassment": 1.5,
+          "Impersonation": 1.4,
+          "Insulting_Flaming": 1.2,
+          "Personal disclosure": 1.6,
+          "Sexualization": 1.9,
+          "Threatening": 1.5,
+          "Trust_Building": 1.7,
+          "emotional_dependency": 1.7,
+          "meeting_escalation": 1.7,
+          "secrecy": 1.9
+        },
+        "Aggressor": {
+          "Denigration_Humiliation": 1.2,
+          "Exclusion": 1.2,
+          "Harassment": 1.3,
+          "Impersonation": 1.3,
+          "Insulting_Flaming": 1.0,
+          "Personal disclosure": 1.2,
+          "Sexualization": 1.5,
+          "Threatening": 1.2,
+          "Trust_Building": 1.1,
+          "emotional_dependency": 1.1,
+          "meeting_escalation": 1.2,
+          "secrecy": 1.2
+        }
+      },
+      "12-15": {
+        "Victim": {
+          "Denigration_Humiliation": 1.7,
+          "Exclusion": 1.5,
+          "Harassment": 1.6,
+          "Impersonation": 1.5,
+          "Insulting_Flaming": 1.1,
+          "Personal disclosure": 1.7,
+          "Sexualization": 1.8,
+          "Threatening": 1.6,
+          "Trust_Building": 1.8,
+          "emotional_dependency": 1.9,
+          "meeting_escalation": 1.9,
+          "secrecy": 1.8
+        },
+        "Aggressor": {
+          "Denigration_Humiliation": 1.4,
+          "Exclusion": 1.1,
+          "Harassment": 1.5,
+          "Impersonation": 1.5,
+          "Insulting_Flaming": 1.1,
+          "Personal disclosure": 1.4,
+          "Sexualization": 1.5,
+          "Threatening": 1.6,
+          "Trust_Building": 1.3,
+          "emotional_dependency": 1.4,
+          "meeting_escalation": 1.5,
+          "secrecy": 1.3
+        }
+      }
+    }
+  },
+  "age_matrix_source": "Age-Adaptive Risk Matrix (8 Nov 2026), quick-reference grid",
+  "source_workbook": "HimaTech_Risk_Score_v4.xlsx"
+}

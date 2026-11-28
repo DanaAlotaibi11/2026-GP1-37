@@ -1,0 +1,43 @@
+{
+  "base_model": "UBC-NLP/MARBERTv2",
+  "max_length": 128,
+  "preprocessing": "light_preprocess (NFC, URL and USER placeholders, HTML removal, whitespace normalization)",
+  "type_labels": [
+    "Denigration_Humiliation",
+    "Exclusion",
+    "Harassment",
+    "Impersonation",
+    "Insulting_Flaming",
+    "Normal",
+    "Personal disclosure",
+    "Sexualization",
+    "Threatening",
+    "Trust_Building",
+    "emotional_dependency",
+    "meeting_escalation",
+    "secrecy"
+  ],
+  "role_units": [
+    "Is_Aggressor",
+    "Is_Victim"
+  ],
+  "role_names": [
+    "Aggressor",
+    "Victim"
+  ],
+  "type_decision": "argmax over Type outputs",
+  "role_decision": "argmax over Role outputs if max score >= role_threshold, otherwise None",
+  "role_threshold": 0.45,
+  "threshold_selection": "Role Macro F1 on out-of-fold predictions, 10-fold StratifiedGroupKFold",
+  "training_config": {
+    "learning_rate": 2e-05,
+    "per_device_train_batch_size": 16,
+    "per_device_eval_batch_size": 64,
+    "num_train_epochs": 3,
+    "weight_decay": 0.01
+  },
+  "class_weighting": "sqrt(negatives / positives) on Type units",
+  "training_samples": 14742,
+  "data_sha256": "f6a8302768d5b8e2d5b78c921efaf198dc9976f25b27863578908a00233def48",
+  "seed": 42
+}
