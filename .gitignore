@@ -3,5 +3,17 @@ build/
 local.properties
 .idea/
 *.iml
-# model files are big; share them outside git
-app/src/main/assets/*.onnx
+.dart_tool/
+.flutter-plugins-dependencies
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.apk
+*.aab
+*.onnx
+*.pt
+*.safetensors
